@@ -1,0 +1,22 @@
+node_modules
+# Keep environment variables out of version control
+.env
+
+# build files
+dist
+
+/src/generated/prisma
+
+.claude
+.agents
+.windsurf
+.http
+.kiro
+.vscode
+.logs
+.pids
+
+skills-lock.json
+
+# prd docs
+prds
